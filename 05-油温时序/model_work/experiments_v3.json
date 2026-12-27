@@ -1,0 +1,22 @@
+{
+  "models": [
+    {
+      "model": "bigru_features",
+      "epoch": 31,
+      "mae": 0.6590192914009094
+    },
+    {
+      "model": "tcn_features",
+      "epoch": 80,
+      "mae": 0.6496967673301697
+    }
+  ],
+  "mae": 0.62367182970047,
+  "weights_existing_bigru_tcn": [
+    0.75,
+    0.05,
+    0.2
+  ],
+  "validation": 2051,
+  "same_validation_reused": true
+}

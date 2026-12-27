@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "run": 1,
+      "hidden": 128,
+      "extra": true,
+      "seed": 41,
+      "epoch": 81,
+      "mae": 0.6364820003509521
+    },
+    {
+      "run": 2,
+      "hidden": 96,
+      "extra": false,
+      "seed": 73,
+      "epoch": 132,
+      "mae": 0.6278793215751648
+    }
+  ],
+  "ensemble_mae": 0.6255733370780945,
+  "model1_weight": 0.30000000000000004,
+  "validation_size": 2051,
+  "baseline_previous_mae": 0.6293
+}

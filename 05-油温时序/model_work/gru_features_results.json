@@ -1,0 +1,6 @@
+{
+  "single_mae": 0.6392320394515991,
+  "best_epoch": 97,
+  "new_ensemble_mae": 0.6232529282569885,
+  "weight_gru_features": 0.15000000000000002
+}
