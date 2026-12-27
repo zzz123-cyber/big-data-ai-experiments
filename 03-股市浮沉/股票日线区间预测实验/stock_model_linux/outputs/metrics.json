@@ -1,0 +1,46 @@
+{
+  "seed": 20261101,
+  "coverage": 0.95,
+  "train_rows": 442,
+  "test_rows": 231,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "args": {
+    "data_dir": ".",
+    "output_dir": "stock_model_linux\\outputs",
+    "seed": 20261101,
+    "folds": 5,
+    "iterations": 400,
+    "threads": 4,
+    "coverage": 0.95,
+    "skip_cv": false
+  },
+  "source_hashes": {
+    "train.csv": "d1893b80766c3a92903ed9f2c1c1b9629762b16741f6857ce4c3f52f30900217",
+    "test.csv": "f8d090bd506f85573094d44dca8a153db8ed6616ea9363b71a62dcdcafc16d60",
+    "sample_submission.csv": "4009c9ce91b4eb5620ab5b8dded46a5285c120994cc5c4b76f4481bf93e86787"
+  },
+  "nested_cv": {
+    "MAE": 1.3514355599547507,
+    "MAPE_percent": 1.1633529435257717,
+    "PICP_percent": 94.57013574660633,
+    "WSMAPE_percent": 120.79927896327357,
+    "Score": 78.17222110010071
+  },
+  "baseline_same_splits": {
+    "MAE": 1.3514355599547507,
+    "MAPE_percent": 1.1633529435257717,
+    "PICP_percent": 94.57013574660633,
+    "WSMAPE_percent": 120.79927896327357,
+    "Score": 78.17222110010071
+  },
+  "folds_below_90_percent": 2,
+  "final_model": {
+    "center": "last_close",
+    "scale": "mean9",
+    "q": 2.228051452625937,
+    "development_n": 353,
+    "calibration_n": 89
+  }
+}

@@ -1,0 +1,25 @@
+股票日线区间预测实验文件说明
+
+一、服务器运行包
+stock_model_linux.zip 可直接上传到 Linux 服务器。解压后请阅读包内 README.md；包内含训练代码、依赖清单、原始数据和本地示例结果。
+
+二、完整代码与结果
+stock_model_linux 文件夹是解压后的新版实验目录：
+  train.py：模型选择、训练、验证和预测。
+  predict.py：加载已训练模型并再次预测。
+  requirements.txt：Python依赖。
+  README.md：Linux服务器操作步骤与方法说明。
+  LOCAL_RESULTS.md：本机Windows实测结果及限制。
+  data：原始数据和提交模板。
+  outputs：本机运行生成的预测、验证指标、模型文件和划分记录。
+  example_results：便于查阅的本地示例结果。
+服务器运行后应提交新生成的 outputs/sample_submission.csv，而 data/sample_submission.csv 是空白模板。outputs/model.joblib 是本机模型，建议在服务器重新训练，不保证跨平台兼容。
+
+三、较早版本
+早期版本 文件夹包含早期训练脚本、依赖清单和单次留出验证结果。其验证方式与新版五折验证不同，成绩不应直接相减比较。
+
+四、课程资料
+课程资料 文件夹含任务PPT、五次实验报告Word模板。第三章文字内容在聊天中，未生成Word报告文件。
+
+五、重要说明
+本地环境运行过完整训练流程，测试集不提供真实标签，无法计算测试集真实成绩。Linux服务器运行需自行安装依赖。该文件夹不包含本地Windows依赖目录，可减少体积和避免系统兼容问题。

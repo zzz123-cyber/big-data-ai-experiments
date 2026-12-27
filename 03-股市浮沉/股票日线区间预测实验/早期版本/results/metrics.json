@@ -1,0 +1,28 @@
+{
+  "seed": 20261101,
+  "model": "last_close",
+  "scale_index": 1,
+  "calibration_q": 1.8436649986430074,
+  "final_calibration_q": 1.8436649986430074,
+  "train_count": 264,
+  "calibration_count": 89,
+  "holdout_count": 89,
+  "final_fit_count": 353,
+  "holdout": {
+    "MAE": 1.6179546797752804,
+    "MAPE_percent": 1.3365663468957136,
+    "PICP_percent": 94.3820224719101,
+    "WSMAPE_percent": 116.88827195196498,
+    "Score": 72.19250270264239
+  },
+  "last_holdout": {
+    "MAE": 1.9119344943820231,
+    "MAPE_percent": 1.5634535293693494,
+    "PICP_percent": 14.606741573033707,
+    "WSMAPE_percent": 36.88444728614246,
+    "Score": 0.0
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1"
+}
